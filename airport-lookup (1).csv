@@ -1,0 +1,7 @@
+iata_code,AUH,DWC,DXB,CAI,ZRH,VIE,ARN,SJJ,OSL,BCN,DEN,DUB
+icao_code,OMAA,OMDW,OMDB,HECA,LSZH,LOWW,ESSA,LQSA,ENGM,LEBL,KDEN,EIDW
+City,Abu Dhabi ,Dubai,Dubai ,Kairo,Kloten,Viin,Uppsala,Butmir,Oslo,el Prat de Llobregat,Denver,Dublin
+Country,Araabia Ühendemiraadid,Araabia Ühendemiraadid,Araabia Ühendemiraadid,Egiptus,Shveits,Austria,Rootsi,Bosnia ja Hertsegoviina,Norra,Hispaania,Ameerika Ühendriigid,Iirimaa
+Airport_name,Abu Dhabi rahvusvaheline lennujaam,Al Maktomi rahvusvaheline lennujaam,Dubai rahvusvaheline lennujaam,Kairo rahvusvaheline lennujaam,Zürichi lennujaam,Viini rahvusvaheline lennujaam,Stockholmi Arlanda lennujaam,Sarajevo rahvusvaheline lennujaam,Oslo Gardermoeni lennujaam,Barcelona El Prati lennujaam,Denveri rahvusvaheline lennujaam,Dublini lennujaam
+latitude(laiusk),24o 25' 59” N,24o 53' 10” N,25o 15' 10” N,30o 7' 19”     N,47o 27' 53” N,48o 6'  37”  N,59o 39' 7” N,43o 49' 29” N,60o 12' 10” N,41o 17' 49” N,0,53o 25' 17” N
+longitude(pikk),54o 39' 4”  E,55o 10' 20”  E,55o 21' 52” E,31o 24' 20”  E,8o 32' 57”  E,16o 34' 11”  E,17o 55' 7” E,18o 19' 53” E,11o 5' 2”   E,2o 4' 42”  E,0,6o 16' 12” W
