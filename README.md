@@ -1,3 +1,0 @@
-# annelaurakoch-prettifier
-
-lendude planeerimine
